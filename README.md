@@ -8,7 +8,7 @@
   <a href="https://github.com/biancaliebetanz">
     <img src="https://img.shields.io/badge/GitHub-biancaliebetanz-54352D?style=flat-square&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/bianca-liebetanz">
+  <a href="https://www.linkedin.com/in/bianca-liebetanz">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-D98F87?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
 </p>
