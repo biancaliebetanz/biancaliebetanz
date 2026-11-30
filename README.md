@@ -2,7 +2,7 @@
 
 # Bianca Liebetanz
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=D98F87&center=true&vCenter=true&width=800&lines=Desenvolvedora+de+Software+Jr.;Análise e Desenvolvimento de Sistemas+%40+FATEC;APIs+REST+%7C+Automa%C3%A7%C3%A3o+%7C+Integra%C3%A7%C3%B5es" alt="Apresentação animada" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=D98F87&center=true&vCenter=true&width=800&lines=Desenvolvedora+de+Software+Jr.;Analise+e+Desenvolvimento+de+Sistemas+%40+FATEC;APIs+REST+%7C+Automa%C3%A7%C3%A3o+%7C+Integra%C3%A7%C3%B5es" alt="Apresentação animada" />
 
 <p>
   <a href="https://github.com/biancaliebetanz">
