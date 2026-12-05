@@ -19,7 +19,7 @@
 
 ### 👩🏻‍💻 About me
 
-Estudante de **Análise e Desenvolvimento de Sistemas (FATEC)** e Desenvolvedora de Software Jr., com experiência em desenvolvimento de aplicações, APIs REST, integração de sistemas, automação de processos e infraestrutura.
+Estudante de **Análise e Desenvolvimento de Sistemas (FATEC)**, com experiência em desenvolvimento de aplicações, APIs REST, integração de sistemas, automação de processos e infraestrutura.
 
 Interesse em **Software Development, Artificial Intelligence, Backend Development e System Integration**.
 
